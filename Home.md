@@ -1,3 +1,8 @@
 Welcome to the midpoint-dockerized wiki!
 
-[[Tags]]
+[[Tags]] - Releases Notes
+
+Recipes to modify the base image:
+
+* [[Switching to the Oracle JVM]]
+* [[Using the JCE Unlimited Strength Jurisdiction Policy Files]]
